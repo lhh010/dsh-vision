@@ -64,7 +64,7 @@ API key 读取顺序：插件配置 `apiKey` → `$DSH_VISION_API_KEY` → `$ZHI
 
 ```sh
 # 1) 取码（放哪都行）
-git clone https://github.com/dsh-external/dsh-vision ~/dsh-plugins/dsh-vision
+git clone https://github.com/lhh010/dsh-vision ~/dsh-plugins/dsh-vision
 # 2) 链接宿主依赖（pnpm 布局下必需，背景见 marisa#2）
 CHECKOUT="$(cd "$(dirname "$(readlink -f "$(command -v dsh)")")/../../.." && pwd)"
 mkdir -p ~/dsh-plugins/dsh-vision/node_modules/@deepseek-ai
@@ -84,7 +84,7 @@ EOF
 <summary>可选：经插件管理器安装（Marisa / plugin-registry）</summary>
 
 ```sh
-dshx install dsh-vision https://github.com/dsh-external/dsh-vision && dshx verify dsh-vision
+dshx install dsh-vision https://github.com/lhh010/dsh-vision && dshx verify dsh-vision
 ```
 
 或 `dsh plugin install ./dsh-vision && dsh plugin enable dsh-vision`。注意 [marisa#2](https://github.com/dsh-external/marisa/issues/2) 修复前，装完仍需按上面第 2 步手工链接宿主依赖。
