@@ -13,6 +13,7 @@ deepseek-v4 看不了图。本插件注册一个 `view_image` 工具：模型带
 
 ## 版本记录
 
+- 2026-12-25：在 dsh 0.3.0-rc.5 上实机验证 `active`；现有 peerDependencies `^0.1.0 || ^0.2.0-rc.1` 已覆盖 rc.5，无需改版本或代码。
 - `v0.1.1`（2026-09-28）：peerDependencies 放宽到 `^0.1.0 || ^0.2.0-rc.1`（dsh-system-prompt / dsh-tools）——dsh 0.2.0 起宿主包升级到 0.2.x，旧的 `^0.1.0` 触发 0.2.0 新增的 peer 强校验，插件被启动时禁用（症状：启动日志 `disabling profile plugin row "dsh-vision"`）。零代码改动，纯 peer 声明修复。
 - `v0.1.0`：首个版本，`view_image` 工具桥接 OpenAI 兼容 VLM。
 
